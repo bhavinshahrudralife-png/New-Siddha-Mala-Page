@@ -1,4 +1,5 @@
 import { BEADS, EXPERTS, BENEFITS, FAQS, IMAGES, DEFAULT_CONTENT } from './content';
+import publishedPage from './publishedPage.json';
 
 export const DEFAULT_PAGE = {
   brand: {
@@ -146,6 +147,39 @@ Object.assign(DEFAULT_PAGE.thankyou, { eyebrow:'YOUR FORM HAS BEEN SUBMITTED', t
 DEFAULT_PAGE.brand.nav = [{ id:'about', label:'The Mala', href:'#about' }, { id:'beads', label:'Sacred Beads', href:'#composition' }, { id:'patrons', label:'Our Clients', href:'#patrons' }, { id:'experts', label:'Founder', href:'#experts' }, { id:'faq', label:'FAQ', href:'#faq' }];
 DEFAULT_PAGE.order = ['signature','spiritual','gallery','story','beads','patrons','benefits','trust','founder','faq','featured'];
 
+// Keep the streamlined collection layout when older saved content is loaded.
+const openingSentence = text => String(text || '').split(/(?<=[.!?])\s+/)[0].trim();
+
+export function streamlinePage(page) {
+  return {
+    ...page,
+    hero: { ...page.hero, description: 'Authentic Rudraksha. A complete 1–14 Mukhi combination with Gauri Shankar and Ganesh.' },
+    spiritual: { ...page.spiritual, paragraphs: [
+      'A traditional 27+1 arrangement of Mukhi Rudraksha, Gauri Shankar and Ganesh, with a South Indian 1-Mukhi Guru bead.',
+      'Carefully selected beads, individual X-ray certification and Rudralife’s signature ACE energisation process.',
+      'Crafted with woollen spacers, with silver or gold cappings and personalised Prana Pratishtha.'
+    ] },
+    gallery: { ...page.gallery,
+      text: 'Selected with care. Prepared with devotion. Crafted into your Siddha Mala.',
+      items: page.gallery.items.map(item => ({ ...item, caption: openingSentence(item.caption) })) },
+    story: { ...page.story, paragraphs: [
+      'Founded in 2001 by Dr. Tanay Seetha, Rudralife brings together authentic Rudraksha, careful craftsmanship and personal guidance.',
+      'Twenty-five years of care, with lifetime support for your Siddha Mala.'
+    ] },
+    founder: { ...page.founder, paragraphs: [
+      'Dr. Tanay Seetha founded Rudralife in 2001. His work combines authentic Rudraksha, thoughtful guidance and the care behind every Siddha Mala.'
+    ] },
+    trust: { ...page.trust, visible: false },
+    order: page.order.filter(key => key !== 'trust'),
+    beads: { ...page.beads, note: '', items: page.beads.items.map(item => ({ ...item, desc: openingSentence(item.desc) })) },
+    patrons: { ...page.patrons, interval_seconds: 4, autoplay: true,
+      items: page.patrons.items.map(item => ({ ...item, text: openingSentence(item.text) })) },
+    faq: { ...page.faq, items: page.faq.items.slice(0, 5).map(item => ({ ...item, a: openingSentence(item.a) })) },
+  };
+}
+
+Object.assign(DEFAULT_PAGE, streamlinePage({ ...DEFAULT_PAGE, ...publishedPage }));
+
 export function mergePage(saved, legacy = {}) {
   const defaults = structuredClone(DEFAULT_PAGE);
   if (legacy.hero_title) defaults.hero.tagline = legacy.hero_title;
@@ -158,5 +192,5 @@ export function mergePage(saved, legacy = {}) {
     Object.entries(override).forEach(([key,value]) => { result[key] = merge(base?.[key], value); });
     return result;
   };
-  return merge(defaults, saved);
+  return streamlinePage(merge(defaults, saved));
 }

@@ -1,0 +1,117 @@
+.bead-photo-section { padding: 54px 0 64px; background: var(--peach-light); border-block: 1px solid var(--warm-border); }
+.bead-photo-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 28px; }
+.bead-photo-heading h2 { font-family: 'Cormorant Garamond', serif; color: var(--wine); font-size: clamp(30px, 3vw, 42px); line-height: 1.15; margin-top: 10px; }
+.bead-photo-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; padding: 12px 16px; border: 1px solid var(--warm-border); color: var(--wine); border-radius: 6px; font-size: 14px; min-height: 44px; }
+.bead-photo-window { overflow-x: auto; }
+.bead-photo-window.is-animated { overflow: hidden; }
+.bead-photo-window:focus-visible { outline: 2px solid var(--copper); outline-offset: -2px; }
+.bead-photo-track { display: flex; width: max-content; }
+.is-animated .bead-photo-track { animation: bead-photo-scroll 72s linear infinite; }
+.bead-photo-group { display: flex; gap: 20px; padding-right: 20px; list-style: none; margin: 0; }
+.bead-photo-card { width: 200px; flex: 0 0 200px; padding: 14px; background: var(--peach); border: 1px solid var(--warm-border); border-radius: 12px; }
+.bead-photo-frame { aspect-ratio: 1; display: grid; place-items: center; background: var(--peach-light); border-radius: 8px; overflow: hidden; }
+.bead-photo-frame img { width: 100%; height: 100%; object-fit: contain; padding: 12px; }
+.bead-photo-card p { text-align: center; color: var(--wine); font-size: 17px; font-weight: 600; line-height: 1.5; margin-top: 14px; }
+.bead-photo-window:hover .bead-photo-track,
+.bead-photo-window:focus-within .bead-photo-track,
+.is-animated .bead-photo-track.is-paused { animation-play-state: paused; }
+@keyframes bead-photo-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .is-animated .bead-photo-track { animation: none; }
+  .bead-photo-window.is-animated { overflow-x: auto; }
+}
+/* Tall, light editorial headings inspired by the owner's visual reference. */
+.landing-page.peach-edition :is(h1, h2, h3, h4) {
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: -.015em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  text-wrap: pretty;
+}
+.peach-edition .hero-heading h1 { font-size: clamp(64px, 7.4vw, 104px); }
+.peach-edition .editorial-title { font-size: clamp(42px, 4.4vw, 62px); }
+.peach-edition .faq-trigger { font-family: 'Manrope', sans-serif; font-weight: 500; text-transform: none; }
+.peach-edition :is(.section-caption, .signature-lead, .signature-point p,
+  .story-copy > p:not(.eyebrow), .mala-gallery-item > p, .orbit-description,
+  .bead-description, .client-text, .founder-text, .benefit-item p,
+  .composition-breakdown p, .emotional-copy > p, .education-answer,
+  .enquiry-copy > p, .spiritual-copy p, .faq-answer) {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--wine);
+  text-wrap: pretty;
+}
+.peach-edition :is(.story-copy, .founder-copy, .client-copy) p { max-width: 62ch; }
+.peach-edition .section-caption { max-width: 48ch; }
+.peach-edition .faq-trigger { font-size: 20px; line-height: 1.55; }
+.peach-edition .hero-tagline { font-size: 19px; line-height: 1.65; }
+.peach-edition .hero-aside-right > p { font-size: 17px; line-height: 1.75; }
+.peach-edition :is(.footer-contact, .footer-links) { font-size: 16px; line-height: 1.8; }
+/* Keep generous reading sizes and a compact hero on phones. */
+@media (max-width: 767px) {
+  .bead-photo-heading { align-items: start; flex-direction: column; gap: 16px; }
+  .bead-photo-card { width: 160px; flex-basis: 160px; padding: 12px; }
+  .bead-photo-group { gap: 14px; padding-right: 14px; }
+.peach-edition { font-size: 17px; }
+.peach-edition :is(.section-caption, .signature-lead, .signature-point p,
+  .story-copy > p:not(.eyebrow), .mala-gallery-item > p, .orbit-description,
+  .bead-description, .client-text, .founder-text,
+  .benefit-item p, .composition-breakdown p, .emotional-copy > p,
+  .education-answer, .enquiry-copy > p, .spiritual-copy p) {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--wine);
+  text-wrap: pretty;
+}
+.peach-edition :is(.story-copy, .founder-copy, .client-copy) p { max-width: 65ch; }
+.peach-edition .section-caption { max-width: 48ch; }
+.peach-edition :is(.eyebrow, .hero-heading .eyebrow, .small-index,
+  .client-role, .founder-role, .founder-stats span) {
+  font-size: 13px;
+  line-height: 1.6;
+  letter-spacing: .1em;
+}
+.peach-edition .brand-announcement { font-size: 13px; }
+.peach-edition :is(.desktop-nav a, .nav-consult, .primary-button, .text-link,
+  .mobile-nav button, .client-dots button) { font-size: 15px; }
+.peach-edition :is(.primary-button, .nav-consult) { min-height: 46px; }
+.peach-edition .editorial-title { font-size: clamp(38px, 10vw, 46px); line-height: 1.08; }
+.peach-edition .hero-tagline { font-size: clamp(17px, 1.4vw, 20px); line-height: 1.65; }
+.peach-edition .hero-aside-right > p { font-size: 17px; line-height: 1.75; }
+.peach-edition .hero-fine-print { font-size: 13px; line-height: 1.65; }
+.peach-edition :is(.bead-detail-meta, .orbit-detail-top, .client-counter,
+  .sequence-play, .scroll-cue, .journey-play) { font-size: 13px; }
+.peach-edition .orbit-detail .bead-controls span { font-size: 12px; line-height: 1.6; }
+.peach-edition :is(.belief-note, .bead-deity, .brochure-note,
+  .footer-disclaimer) { font-size: 14px; line-height: 1.8; }
+.peach-edition .faq-layout { grid-template-columns: minmax(0, .85fr) minmax(0, 1.4fr); gap: 64px; }
+.peach-edition .faq-trigger { font-size: clamp(19px, 1.6vw, 22px); line-height: 1.5; padding-block: 27px; }
+.peach-edition .faq-trigger small { font-size: 14px; padding-top: 4px; }
+.peach-edition .faq-answer { font-size: 18px; line-height: 1.85; color: var(--wine); padding-bottom: 28px; }
+.peach-edition :is(.footer-contact, .footer-links, .footer-top > div:first-child > p) { font-size: 16px; line-height: 1.8; }
+.peach-edition .footer-bottom { font-size: 13px; line-height: 1.7; }
+.consultation-dialog .consultation-form .form-field label,
+.peach-edition .consultation-form .form-field label { font-size: 14px; line-height: 1.6; }
+.consultation-dialog .consultation-form .form-field :is(input, textarea),
+.peach-edition .consultation-form .form-field :is(input, textarea),
+.consultation-dialog .phone-combo select { font-size: 16px !important; }
+  .peach-edition .section-space { padding-block: 60px; }
+  .peach-edition .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .peach-edition .faq-trigger > span { gap: 14px; }
+  .peach-edition .faq-answer { padding-left: 31px; }
+  .peach-edition .hero-heading { top: 138px; padding-inline: 20px; }
+  .peach-edition .hero-heading h1 { font-size: clamp(40px, 12vw, 58px); }
+  .peach-edition .hero-tagline { max-width: 32ch; margin-inline: auto; }
+  .peach-edition .hero-aside-left { top: auto; bottom: 126px; width: 42%; }
+  .peach-edition .hero-aside-left > p { font-size: 14px; line-height: 1.65; }
+  .peach-edition .hero-aside-right { top: auto; bottom: 126px; max-width: 43%; }
+  .peach-edition .hero-aside-right .text-link { font-size: 14px; }
+  .peach-edition .hero-aside-right > p,
+  .peach-edition .hero-aside-right .hero-certified { display: none; }
+  .peach-edition .hero-bottom { bottom: 58px; }
+  .peach-edition .mala-reveal-heading .editorial-title { font-size: 38px; }
+  .peach-edition .mala-note p { font-size: 21px; }
+  .peach-edition .mobile-consultation-bar { font-size: 14px; min-height: 46px; }
+}

@@ -1,0 +1,903 @@
+{
+  "brand": {
+    "logo": "/assets/rudralife/logo.png",
+    "name": "Rudralife",
+    "tagline": "Rudraksha power for you.",
+    "announcement": "A sacred tradition. A personal connection.",
+    "show_announcement": true,
+    "consultation_label": "Free consultation",
+    "mobile_consultation_label": "Speak with an expert",
+    "nav": [
+      {
+        "id": "about",
+        "label": "The Mala",
+        "href": "#about"
+      },
+      {
+        "id": "beads",
+        "label": "Sacred Beads",
+        "href": "#composition"
+      },
+      {
+        "id": "patrons",
+        "label": "Our Clients",
+        "href": "#patrons"
+      },
+      {
+        "id": "experts",
+        "label": "Founder",
+        "href": "#experts"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ",
+        "href": "#faq"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "RUDRALIFE’S SIGNATURE CREATION",
+    "title": "The Siddha Mala.",
+    "tagline": "One mala. A complete spiritual companion.",
+    "description": "Authentic Rudraksha. A complete 1–14 Mukhi combination with Gauri Shankar and Ganesh.",
+    "image": "/assets/published/e1dcad72-4f21-4c53-b0fa-99cca65248e6.png",
+    "image_alt": "The complete Siddha Mala in the product photograph supplied by Rudralife",
+    "composition_label": "01 — THE SACRED COMBINATION",
+    "composition": "1–14 Mukhi.\nGauri Shankar.\nGanesh.",
+    "note": "Every bead, a purpose.\nTogether, a complete whole.",
+    "badge": "NATURAL RUDRAKSHA · RUDRALIFE",
+    "cta_label": "Find your Siddha Mala",
+    "secondary_label": "Discover the beads",
+    "scroll_label": "A sacred journey, bead by bead",
+    "edition": "A SACRED COMBINATION · A PERSONAL CONNECTION",
+    "reveal_eyebrow": "MANY SACRED ENERGIES. ONE MALA.",
+    "reveal_title": "Rudralife's Sacred Signature\nThe Siddha Mala",
+    "reveal_left_label": "NATURALLY EXTRAORDINARY",
+    "reveal_left_text": "Chosen with care.\nJoined by tradition.",
+    "reveal_right_label": "THE COMPLETE SIDDHA MALA",
+    "reveal_right_text": "Divine · Sacred · Powerful"
+  },
+  "intro": {
+    "visible": true,
+    "eyebrow": "A MOMENT FOR YOURSELF",
+    "title": "Beyond the everyday.\nCloser to yourself.",
+    "text": "Some connections are felt before they are understood. A quiet moment. A clearer intention. A sacred reminder of what matters to you.",
+    "note": "Your journey begins with a conversation.",
+    "cta_label": "Begin your connection",
+    "image": "/assets/rudralife/bead-clean-14.png"
+  },
+  "signature": {
+    "visible": false,
+    "eyebrow": "RUDRALIFE’S SACRED SIGNATURE",
+    "title": "Not just worn.\nDeeply connected.",
+    "text": "Not simply a string of beads, but a considered combination. Siddha Mala brings 1 to 14 Mukhi, Gauri Shankar and Ganesh Rudraksha together, each carrying its own traditional association and natural character.",
+    "image": "/assets/published/a2fd0d28-54f5-4014-afa2-b8e9350cacf6.png",
+    "image_alt": "Full gold-fitted Siddha Mala",
+    "points": [
+      {
+        "id": "composition",
+        "title": "A complete combination",
+        "text": "1 to 14 Mukhi, Gauri Shankar and Ganesh Rudraksha."
+      },
+      {
+        "id": "individual",
+        "title": "Naturally individual",
+        "text": "The grooves, contours and texture of every bead are shaped by nature. No two natural Rudraksha look exactly alike."
+      },
+      {
+        "id": "guidance",
+        "title": "Chosen with understanding",
+        "text": "Understand the bead grades, finish and exact configuration before choosing. Our panel guides you through the details, without obligation."
+      }
+    ],
+    "brochure": "https://www.rudralife.com/siddha-mala/assets/siddha-mala-brochure.pdf",
+    "brochure_label": "Original Rudralife brochure",
+    "brochure_note": "PDF · 9.22 MB. Traditional claims in the source brochure reflect spiritual beliefs, not guaranteed outcomes.",
+    "cta_label": "Speak with an expert"
+  },
+  "story": {
+    "visible": true,
+    "eyebrow": "25 Years of Rudralife. A Tradition Built on Trust.",
+    "title": "25 years of care, craftsmanship and Rudraksha.",
+    "image": "/assets/published/d432f948-5bb5-4802-b428-fb8b092fe642.webp",
+    "image_alt": "Rudralife Siddha Mala displayed with its presentation box",
+    "caption": "SINCE 2001 · A RUDRALIFE SIGNATURE CREATION",
+    "paragraphs": [
+      "Founded in 2001 by Dr. Tanay Seetha, Rudralife brings together authentic Rudraksha, careful craftsmanship and personal guidance.",
+      "Twenty-five years of care, with lifetime support for your Siddha Mala."
+    ],
+    "signoff": "",
+    "link_label": "",
+    "source": "",
+    "anniversary_number": "",
+    "anniversary_label": "",
+    "anniversary_since": ""
+  },
+  "gallery": {
+    "visible": true,
+    "eyebrow": "Made with Care, Chosen with Purpose",
+    "title": "Discover the Siddha Mala",
+    "text": "Selected with care. Prepared with devotion. Crafted into your Siddha Mala.",
+    "items": [
+      {
+        "id": "gold",
+        "title": "Selecting the Rudraksha",
+        "image": "/assets/published/4267f757-b6fe-438e-b510-4dc00a8950b9.webp",
+        "alt": "Every Bead, Carefully Tested.",
+        "caption": "Each Siddha Mala begins with carefully selected Rudraksha beads from the season’s fresh harvest."
+      },
+      {
+        "id": "natural",
+        "title": "Preparing Every Bead",
+        "image": "/assets/published/217f4e72-71a7-4791-99ab-bfbc83a68645.webp",
+        "alt": "Crafted With Care.",
+        "caption": "Once selected, the beads are carefully handled and prepared for the next stage."
+      },
+      {
+        "id": "detail",
+        "title": "Bringing the Mala",
+        "image": "/assets/published/b5ebaa1c-401a-40d3-a572-0a58217898fc.webp",
+        "alt": "A Sacred Creation, Complete.",
+        "caption": "The selected beads are brought together in the traditional 27+1 arrangement, with woollen spacers and careful attention to the placement of every bead."
+      }
+    ]
+  },
+  "beads": {
+    "visible": true,
+    "eyebrow": "THE SACRED COMPOSITION",
+    "title": "A closer look.\nA deeper connection.",
+    "text": "Explore each sacred form, its traditional meaning and its place in the complete combination.",
+    "centre_label": "THE SIDDHA MALA",
+    "image": "/assets/published/e1dcad72-4f21-4c53-b0fa-99cca65248e6.png",
+    "description_label": "SACRED RUDRAKSHA",
+    "source_label": "Explore at Rudralife",
+    "cta_label": "Ask about this bead",
+    "note": "",
+    "items": [
+      {
+        "id": "1",
+        "name": "1 Mukhi ",
+        "deity": "Bhagwan Shiv",
+        "theme": "Spiritual awareness",
+        "desc": "The One Mukhi Rudraksha reduces the malefic effects of the Sun.",
+        "img": "/assets/published/2c0b4ecb-ce5f-4c40-a369-ee5c85587f62.png",
+        "qty": "1 bead",
+        "source": "",
+        "quantity": 1,
+        "locations": [
+          {
+            "id": "b152184d",
+            "x": 50,
+            "y": 50,
+            "verified": false,
+            "image": "/assets/published/65b9611d-5a5d-4493-8d8f-b172cc98a986.png",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "name": "2 Mukhi",
+        "deity": "Lord Ardhanareeshwar",
+        "theme": "Harmony & unity",
+        "desc": "This Rudraksha controls the malefic effects of the planet Moon.",
+        "img": "/assets/published/6bfdd8d5-676c-4f3a-9bf4-5d211ff02658.png",
+        "qty": "3 beads",
+        "source": "",
+        "quantity": 3,
+        "locations": []
+      },
+      {
+        "id": "3",
+        "name": "3 Mukhi",
+        "deity": "Agni",
+        "theme": "A fresh beginning",
+        "desc": "The 3 Mukhi Rudraksha is blessed by Agni (fire).",
+        "img": "/assets/published/24934528-8701-4c3f-9cbb-a61a359b69c5.png",
+        "qty": "3 beads",
+        "source": "",
+        "quantity": 3,
+        "locations": []
+      },
+      {
+        "id": "4",
+        "name": "4 Mukhi",
+        "deity": "Brahma",
+        "theme": "Knowledge & expression",
+        "desc": "A person wearing this Rudraksha is known to get shining intelligent eyes, a balanced mind while using the art of creative verbal expression.",
+        "img": "/assets/published/7c5e0907-f755-4614-8be5-3bbc0675f688.png",
+        "qty": "3 beads",
+        "source": "",
+        "quantity": 3,
+        "locations": []
+      },
+      {
+        "id": "5",
+        "name": "5 Mukhi",
+        "deity": "Kalagni Rudra",
+        "theme": "Peace & balance",
+        "desc": "This is a very important Rudraksha that has found a permanent place for itself in the Shiv Mala and Swasthya Bandh.Very often even the higher Mukhi Rudrakshas are worn with this bead because of its potent energy.All the desires of the wearer are said to be fulfilled and one is said to be released from all bonds.",
+        "img": "/assets/published/5c27aaf3-aa7c-459f-b1c0-b25f6eba15a7.png",
+        "qty": "3 beads",
+        "source": "",
+        "quantity": 3,
+        "locations": []
+      },
+      {
+        "id": "6",
+        "name": "6 Mukhi",
+        "deity": "Bhagwan Kartik",
+        "theme": "Venus",
+        "desc": "The wearer of a 6 Mukhi Rudraksha is said to become a skilled speaker.",
+        "img": "/assets/published/2d0b7e9f-37b8-4649-b812-c7d63c2d83ef.png",
+        "qty": "3 beads",
+        "source": "",
+        "quantity": 3,
+        "locations": []
+      },
+      {
+        "id": "7",
+        "name": "7 Mukhi",
+        "deity": "Mahalakshmi",
+        "theme": "Saturn",
+        "desc": "Wearers of the 7 Mukhi experience an upward trend in gaining income with finances stabilizing.",
+        "img": "/assets/published/ad2d8771-ec0d-41a3-b222-085c1df00bbe.png",
+        "qty": "3 beads",
+        "source": "",
+        "quantity": 3,
+        "locations": []
+      },
+      {
+        "id": "8",
+        "name": "8 Mukhi",
+        "deity": "Lord Ganesha",
+        "theme": "Rahu",
+        "desc": "According to Shastras, that the wearer of this Rudraksha becomes victorious in life.Logical and analytical skills are considerably enhanced.",
+        "img": "/assets/published/e7fe2790-88f7-492f-9932-c169721d865f.png",
+        "qty": "1 bead",
+        "source": "",
+        "quantity": 1,
+        "locations": []
+      },
+      {
+        "id": "9",
+        "name": "9 Mukhi",
+        "deity": "Devi Durga",
+        "theme": "Ketu",
+        "desc": "It is said that it bestows energy, dynamism and courage to the wearer in abundance.",
+        "img": "/assets/published/b69a6cc9-042e-456f-9e22-f8754081ed7b.png",
+        "qty": "1 bead",
+        "source": "",
+        "quantity": 1,
+        "locations": []
+      },
+      {
+        "id": "10",
+        "name": "10 Mukhi",
+        "deity": "Lord Vishnu",
+        "theme": "Protection & positivity",
+        "desc": "It is believed that it tones down the malefic effects of the Navgrahas (nine planets) and the Kaal Sarp Dosh.",
+        "img": "/assets/published/7d8bd670-670e-4467-ae28-168d6dcb2b18.png",
+        "qty": "1 bead",
+        "source": "https://www.rudralife.com/product/ten-mukhi-small-rudraksha",
+        "quantity": 1,
+        "locations": []
+      },
+      {
+        "id": "11",
+        "name": "11 Mukhi",
+        "deity": "Lord Hanuman",
+        "theme": "Devotion & confidence",
+        "desc": "It is believed that this bead is very effective in aiding the process of decision making.",
+        "img": "/assets/published/d3c4b10b-755f-40ca-b08f-a7bf61a929de.png",
+        "qty": "1 bead",
+        "source": "https://www.rudralife.com/product/eleven-mukhi-small-rudraksha",
+        "quantity": 1,
+        "locations": []
+      },
+      {
+        "id": "12",
+        "name": "12 Mukhi",
+        "deity": "Lord Surya",
+        "theme": "Leadership & vitality",
+        "desc": "It is believed that this bead aids in the acquisition of name, fame, power and position.",
+        "img": "/assets/published/f45d57d5-1518-40e9-b0d2-20d994ba7355.png",
+        "qty": "1 bead",
+        "source": "https://www.rudralife.com/product/twelve-mukhi-small-rudraksha",
+        "quantity": 1,
+        "locations": []
+      },
+      {
+        "id": "13",
+        "name": "13 Mukhi",
+        "deity": "Indra & Kamadeva",
+        "theme": "Charisma & fulfilment",
+        "desc": "It is believed that this bead provides the right vocal charm and power that enhances verbal communication.",
+        "img": "/assets/published/970258d6-9212-4f17-81d1-9a01730f3109.png",
+        "qty": "1 bead",
+        "source": "https://www.rudralife.com/product/thirteen-mukhi-small-rudraksha",
+        "quantity": 1,
+        "locations": []
+      },
+      {
+        "id": "14",
+        "name": "14 Mukhi",
+        "deity": "Lord Hanuman",
+        "theme": "Intuition & clarity",
+        "desc": "It is said that this bead nullifies the malefic effects of both Mars and Saturn.",
+        "img": "/assets/published/ec6d3e67-5725-4d10-b5f4-9384d79a9c6e.png",
+        "qty": "1 bead",
+        "source": "https://www.rudralife.com/product/fourteen-mukhi-large-rudraksha",
+        "quantity": 1,
+        "locations": []
+      },
+      {
+        "id": "15",
+        "name": "Gauri Shankar",
+        "deity": "Shiva & Parvati",
+        "theme": "Connection & harmony",
+        "desc": "A symbol of harmony, the Rudraksha is most popularly recommended for building strong relationships and bring marital happiness.",
+        "img": "/assets/published/67491337-08cd-4901-a8f0-95198d7cd536.png",
+        "qty": "1 bead",
+        "source": "https://www.rudralife.com/product/gaurishankar-rudraksha",
+        "quantity": 1,
+        "locations": []
+      },
+      {
+        "id": "16",
+        "name": "Ganesh",
+        "deity": "Lord Ganesha",
+        "theme": "Wisdom & beginnings",
+        "desc": "Presence of a trunk like stem in a Rudraksha is called Ganesh Rudraksha.",
+        "img": "/assets/published/16d993e4-85f3-4e2a-81f2-649b568e8986.png",
+        "qty": "1 bead",
+        "source": "https://www.rudralife.com/product/ganesh-rudraksha",
+        "quantity": 1,
+        "locations": []
+      }
+    ],
+    "breakdown": "3 each of 2–7 Mukhi (18) + 1 each of 8–14 Mukhi (7) + Half-Moon 1 Mukhi, Gauri Shankar and Ganesh (3) = 28 beads.",
+    "mapping_note": "Exact placement varies by mala. Our experts can identify this bead in your selected piece.",
+    "location_label": "Location in this mala",
+    "full_view_label": "Full mala",
+    "orbit_seconds": 70,
+    "interval_seconds": 5,
+    "autoplay": true,
+    "orbit_hint": "Tap any bead around the mala to explore it"
+  },
+  "education": {
+    "visible": true,
+    "eyebrow": "SACRED KNOWLEDGE",
+    "title": "Understanding\nyour Siddha Mala.",
+    "text": "A little understanding makes the connection more meaningful.",
+    "items": [
+      {
+        "id": "meaning",
+        "q": "What makes this combination distinct?",
+        "a": "The Siddha Mala brings together 1 to 14 Mukhi, Gauri Shankar and Ganesh Rudraksha. The listed composition contains 28 beads across 16 distinct forms. Repeated Mukhi forms are part of that composition, not separate varieties."
+      },
+      {
+        "id": "composition",
+        "q": "How many beads does the mala contain?",
+        "a": "The source-confirmed configuration contains three each of 2 to 7 Mukhi, one each of 8 to 14 Mukhi, one Half-Moon 1 Mukhi, one Gauri Shankar and one Ganesh: 28 in total. Ask your consultant to confirm the exact configuration of the variant you choose."
+      },
+      {
+        "id": "personal",
+        "q": "How should I choose my mala?",
+        "a": "Your intentions, preferences and the available bead grades and finishes can guide your choice. A Rudralife expert can explain these differences and recommend an appropriate combination without a consultation charge."
+      }
+    ]
+  },
+  "benefits": {
+    "visible": true,
+    "eyebrow": "A PURPOSE IN EVERY BEAD",
+    "title": "For your everyday journey",
+    "text": "Sacred intentions. An everyday connection.",
+    "items": [
+      {
+        "title": "Spiritual practice",
+        "desc": "A meaningful companion for meditation, mantra chanting and moments of inner reflection.",
+        "id": "1",
+        "image": "/assets/published/6b74eea4-76dd-4c9e-b9f8-f3c479fad80d.png"
+      },
+      {
+        "title": "Peace & balance",
+        "desc": "A sacred symbol of calm, mindfulness and the intention to live with greater balance.",
+        "id": "2",
+        "image": "/assets/published/7eacd3a6-5c9f-4696-bcbe-03efcf0ea975.png"
+      },
+      {
+        "title": "Purpose & growth",
+        "desc": "Chosen for blessings in career, business and personal growth.",
+        "id": "3",
+        "image": "/assets/published/37e82408-ec8c-4982-8456-315cf8130e49.png"
+      },
+      {
+        "title": "Harmony & connection",
+        "desc": "Chosen as a reminder to move forward with clarity, confidence and purposeful intention.",
+        "id": "4",
+        "image": "/assets/published/dd69af2a-a974-443d-a98f-793a9ce97cb7.png"
+      }
+    ],
+    "note": "Spiritual associations are rooted in tradition and personal belief, not guaranteed medical, financial or other specific outcomes."
+  },
+  "patrons": {
+    "visible": true,
+    "eyebrow": "THEY CHOSE THE SIDDHA MALA",
+    "title": "Personal journeys.\nOne sacred mala.",
+    "text": "From the Rudralife family",
+    "items": [
+      {
+        "id": "milind",
+        "name": "Milind Soman",
+        "role": "Model, actor & fitness icon",
+        "image": "/assets/published/21e4960a-795e-4840-9e3b-b7a704a1f050.webp",
+        "image_alt": "Milind Soman during his visit to Rudralife",
+        "text": "Milind Soman visited Rudralife and chose the Siddha Mala as his personal companion."
+      },
+      {
+        "id": "dimple",
+        "name": "Dimple Kapadia",
+        "role": "Actress",
+        "image": "/assets/published/72a8dba5-d358-4878-990e-af972cc876f5.png",
+        "image_alt": "Dimple Kapadia with the Rudralife team",
+        "text": "Dimple Kapadia met the Rudralife team and selected the Siddha Mala after a personal consultation."
+      },
+      {
+        "id": "archana",
+        "name": "Archana Wani",
+        "role": "Rudralife client",
+        "image": "/assets/published/4051c7d4-0710-4678-9217-bcdc8fbfadda.png",
+        "image_alt": "Archana Wani, Rudralife client",
+        "text": "Archana Wani chose the Rudralife Siddha Mala after a personal conversation with the expert panel."
+      },
+      {
+        "id": "sunil",
+        "name": "Sunil Kumar",
+        "role": "Rudralife client",
+        "image": "/assets/published/4d03ac9e-a832-45df-a69a-512a9ad52ffb.png",
+        "image_alt": "Sunil Kumar, Rudralife client",
+        "text": "Sunil Kumar came to Rudralife looking for an authentic, complete combination rather than a single bead."
+      }
+    ],
+    "source_label": "Voices from Rudralife",
+    "interval_seconds": 4,
+    "autoplay": true
+  },
+  "trust": {
+    "visible": false,
+    "eyebrow": "The right guidance makes all the difference.",
+    "title": "Speak with an Expert",
+    "items": [
+      {
+        "id": "authenticity",
+        "title": "Carefully Selected Beads",
+        "text": "Learn how each Rudraksha bead is selected, inspected and accompanied by its own X-ray certification."
+      },
+      {
+        "id": "configuration",
+        "title": "Find Your Siddha Mala",
+        "text": "Explore the 27+1 arrangement, available sizes and finishing options before making your choice."
+      },
+      {
+        "id": "care",
+        "title": "Support for a Lifetime",
+        "text": "Get guidance on caring for your Siddha Mala, along with complimentary repair, remaking and re-energisation services."
+      }
+    ],
+    "cta_label": "Ask an expert"
+  },
+  "experts": {
+    "visible": true,
+    "eyebrow": "KNOWLEDGE. EXPERIENCE. EMPATHY.",
+    "title": "Guided by knowledge.\nGrounded in care.",
+    "cta_label": "Meet your guide",
+    "profile_cta": "Consult this expert",
+    "items": [
+      {
+        "name": "Dr. Tanay Seetha",
+        "role": "Founder of Rudralife",
+        "desc": "A life dedicated to studying Rudraksha. Dr. Tanay Seetha brings deep knowledge, commitment and spiritual understanding to Rudralife.",
+        "img": "/assets/rudralife/portrait-1.webp",
+        "id": "1"
+      },
+      {
+        "name": "Hemlata Sojitra",
+        "role": "Director — Operations & Head Panel Expert",
+        "desc": "At Rudralife since 2007, Hemlata brings her knowledge of astronumerology and a compassionate approach to personalised guidance.",
+        "img": "/assets/rudralife/portrait-2.webp",
+        "id": "2"
+      },
+      {
+        "name": "Saumil Seetha",
+        "role": "Director & Head Panel Expert",
+        "desc": "Known for his calm approach, Saumil listens without judgement and supports people with thoughtful Rudraksha recommendations.",
+        "img": "/assets/rudralife/portrait-4.webp",
+        "id": "3"
+      },
+      {
+        "name": "Dhruv Prakash Sinha",
+        "role": "Senior Panel Expert",
+        "desc": "A postgraduate in physics and a spiritual seeker, Dhruv has shared his expertise in Rudraksha and meditation at Rudralife since 2009.",
+        "img": "/assets/rudralife/portrait-6.webp",
+        "id": "4"
+      },
+      {
+        "name": "Shruti Sharma",
+        "role": "Senior Panel Expert",
+        "desc": "Shruti brings her knowledge of Vedic practices, astrology and numerology to thoughtful, personal consultations.",
+        "img": "/assets/rudralife/portrait-5.webp",
+        "id": "5"
+      },
+      {
+        "name": "Madhulika Namboodiri",
+        "role": "Senior Panel Expert",
+        "desc": "An Arts graduate from Jesus and Mary College, Madhulika leads Delhi operations and brings years of compassionate counselling experience.",
+        "img": "/assets/rudralife/portrait-7.webp",
+        "id": "6"
+      },
+      {
+        "name": "Shilpa Aggarwal",
+        "role": "Panel Expert",
+        "desc": "Shilpa puts customer happiness first, offering dedicated guidance and a people-centred approach to Rudraksha.",
+        "img": "/assets/rudralife/portrait-3.webp",
+        "id": "7"
+      }
+    ]
+  },
+  "community": {
+    "visible": true,
+    "eyebrow": "A SHARED TRADITION",
+    "title": "Wherever you begin,\nmake it personal.",
+    "text": "From spiritual practice to the rhythms of everyday life, every seeker brings a different story. Our team begins by listening to yours.",
+    "cta_label": "Start a conversation",
+    "points": [
+      {
+        "id": "listen",
+        "title": "We listen",
+        "text": "Your aspirations and questions come first."
+      },
+      {
+        "id": "explain",
+        "title": "We explain",
+        "text": "Understand the beads, grades and finishes."
+      },
+      {
+        "id": "guide",
+        "title": "We guide",
+        "text": "A personal recommendation, without obligation."
+      }
+    ],
+    "stats": [
+      {
+        "id": "clients",
+        "label": "Clients",
+        "value": "",
+        "suffix": "",
+        "visible": false,
+        "verified": false,
+        "source": ""
+      },
+      {
+        "id": "repeat",
+        "label": "Repeat customers",
+        "value": "",
+        "suffix": "%",
+        "visible": false,
+        "verified": false,
+        "source": ""
+      },
+      {
+        "id": "countries",
+        "label": "Countries served",
+        "value": "",
+        "suffix": "+",
+        "visible": false,
+        "verified": false,
+        "source": ""
+      }
+    ]
+  },
+  "faq": {
+    "visible": true,
+    "eyebrow": "A LITTLE MORE CLARITY",
+    "title": "Naturally,\nyou have questions.",
+    "cta_label": "Request a free consultation",
+    "items": [
+      {
+        "q": "What is the Siddha Mala?",
+        "a": "Siddha Mala is a registered and trademarked creation of Rudralife.",
+        "id": "1"
+      },
+      {
+        "q": "Which Rudraksha beads are included?",
+        "a": "The combination includes one Half Moon 1 Mukhi, three each of 2 to 7 Mukhi, one each of 8 to 14 Mukhi, one Gauri Shankar and one Ganesh Rudraksha.",
+        "id": "2"
+      },
+      {
+        "q": "Who can wear a Siddha Mala?",
+        "a": "Rudralife recommends Rudraksha for people from all walks of life.",
+        "id": "3"
+      },
+      {
+        "q": "How is its authenticity verified?",
+        "a": "Rudralife offers lab-certified Rudraksha.",
+        "id": "4"
+      },
+      {
+        "q": "How should I care for my mala?",
+        "a": "Keep your Rudraksha clean and handle it with care.",
+        "id": "5"
+      }
+    ]
+  },
+  "consultation": {
+    "visible": true,
+    "eyebrow": "YOUR JOURNEY IS PERSONAL",
+    "title": "Let’s find\nyour connection.",
+    "text": "A conversation, not a commitment. Our expert panel is here to understand you and recommend the right Rudraksha for your journey.",
+    "note": "Personalised guidance. Always complimentary.",
+    "whatsapp_label": "Prefer WhatsApp?",
+    "popup_label": "Open consultation form"
+  },
+  "form": {
+    "title": "Free consultation",
+    "description": "Share a few details and a Rudralife expert will personally get in touch with you.",
+    "submit_label": "Submit your form",
+    "sending_label": "Submitting",
+    "privacy": "Your details are used to respond to your enquiry.",
+    "country_label": "Country code",
+    "country_placeholder": "Code",
+    "interest_label": "Your interest",
+    "success_label": "Your enquiry has been received.",
+    "fields": [
+      {
+        "key": "name",
+        "label": "Full name",
+        "placeholder": "Your full name",
+        "required": true
+      },
+      {
+        "key": "email",
+        "label": "Email ID",
+        "placeholder": "you@example.com",
+        "required": true
+      },
+      {
+        "key": "phone",
+        "label": "Phone number",
+        "placeholder": "Your phone number",
+        "required": true
+      },
+      {
+        "key": "company",
+        "label": "City",
+        "placeholder": "City Name",
+        "required": true
+      },
+      {
+        "key": "profession",
+        "label": "Profession",
+        "placeholder": "Your profession",
+        "required": false
+      },
+      {
+        "key": "message",
+        "label": "Your message",
+        "placeholder": "Tell us what you are looking for",
+        "required": false
+      }
+    ]
+  },
+  "footer": {
+    "phone": "+91 96199 90717",
+    "email": "info@rudralife.com",
+    "whatsapp": "+917208819922",
+    "address": "901, Sri Krishna, New Link Road, Andheri (West), Mumbai — 400 053",
+    "hours": "Mon – Sat · 10:00 AM to 7:00 PM (IST)",
+    "website": "www.rudralife.com",
+    "title": "Rudraksha power for you.",
+    "copyright": "Rudralife Services Pvt Ltd. All rights reserved.",
+    "privacy_url": "https://www.rudralife.com/privacy-policy",
+    "privacy_label": "Privacy",
+    "terms_url": "https://www.rudralife.com/terms-and-conditions",
+    "terms_label": "Terms",
+    "disclaimer": "Rudraksha is worn as a matter of faith and belief. Traditional associations are based on scriptures and individual experiences, not guaranteed outcomes or medical advice. Rudralife guarantees the quality of its beads, not their effects.",
+    "links": [
+      {
+        "id": "beads",
+        "label": "The sacred beads",
+        "href": "#composition"
+      },
+      {
+        "id": "experts",
+        "label": "Our experts",
+        "href": "#experts"
+      },
+      {
+        "id": "faq",
+        "label": "Your questions",
+        "href": "#faq"
+      }
+    ]
+  },
+  "thankyou": {
+    "eyebrow": "YOUR FORM HAS BEEN SUBMITTED",
+    "title": "Thank you",
+    "text": "Your consultation request has reached the Rudralife team. An expert will personally get in touch with you shortly.",
+    "home_label": "Back to the Siddha Mala",
+    "whatsapp_label": "Continue on WhatsApp",
+    "image": "/assets/published/65b9611d-5a5d-4493-8d8f-b172cc98a986.png",
+    "steps_title": "What happens next",
+    "steps": [
+      {
+        "id": "review",
+        "title": "We review your details",
+        "text": "Our team reads your message and understands what you are looking for."
+      },
+      {
+        "id": "call",
+        "title": "An expert calls you",
+        "text": "A Rudralife expert reaches out on the phone number you shared."
+      },
+      {
+        "id": "guide",
+        "title": "Personal guidance",
+        "text": "Understand the Siddha Mala, its beads and options—without obligation."
+      }
+    ]
+  },
+  "seo": {
+    "title": "Siddha Mala — A Sacred Connection | Rudralife",
+    "description": "Discover Rudralife’s Siddha Mala: authentic 1–14 Mukhi, Gauri Shankar and Ganesh Rudraksha. Explore the full combination and request a free personal consultation.",
+    "image": "/assets/published/97fe801c-879d-4b2d-8fcd-51524affc19f.webp"
+  },
+  "motion": {
+    "enabled": true,
+    "journey_length": 3.2,
+    "section_reveals": true
+  },
+  "order": [
+    "signature",
+    "spiritual",
+    "gallery",
+    "story",
+    "beads",
+    "patrons",
+    "benefits",
+    "founder",
+    "faq",
+    "featured"
+  ],
+  "appearance": {
+    "background": "#fae7dc",
+    "alternate": "#f3d8c8",
+    "surface": "#fff1e7",
+    "heading": "#642c2b",
+    "body": "#795048",
+    "accent": "#a25737",
+    "muted": "#88665b",
+    "border": "#d8b7a4"
+  },
+  "beadJourney": {
+    "visible": true,
+    "eyebrow": "SIXTEEN FORMS. MANY MEANINGS.",
+    "title": "Every bead\nhas a story.",
+    "text": "Meet the sacred forms that make the Siddha Mala complete.",
+    "interval_seconds": 5,
+    "autoplay": true,
+    "play_label": "Play bead journey",
+    "pause_label": "Pause bead journey",
+    "cta_label": "Explore the complete mala",
+    "deity_label": "TRADITIONAL ASSOCIATION",
+    "note": "Spiritual associations, not guaranteed outcomes."
+  },
+  "spiritual": {
+    "visible": true,
+    "eyebrow": "RUDRAKSHA & SHIVA",
+    "title": "A Legacy of Devotion. A Symbol of Purpose.",
+    "image": "/assets/published/e4a4bbfa-27e1-496f-81e0-b8217e167dae.webp",
+    "image_alt": "Lord Shiva and Rudraksha, from Rudralife’s Mahashivratri article",
+    "caption": "A SACRED STORY, PASSED THROUGH GENERATIONS",
+    "paragraphs": [
+      "A traditional 27+1 arrangement of Mukhi Rudraksha, Gauri Shankar and Ganesh, with a South Indian 1-Mukhi Guru bead.",
+      "Carefully selected beads, individual X-ray certification and Rudralife’s signature ACE energisation process.",
+      "Crafted with woollen spacers, with silver or gold cappings and personalised Prana Pratishtha."
+    ],
+    "source": "",
+    "source_label": ""
+  },
+  "founder": {
+    "visible": true,
+    "eyebrow": "THE FOUNDER OF RUDRALIFE",
+    "name": "Dr. Tanay Seetha",
+    "role": "Founder & Rudraksha expert",
+    "title": "A life dedicated\nto Rudraksha.",
+    "paragraphs": [
+      "Dr. Tanay Seetha founded Rudralife in 2001. His work combines authentic Rudraksha, thoughtful guidance and the care behind every Siddha Mala."
+    ],
+    "stats": [
+      {
+        "id": "founded",
+        "value": "2001",
+        "label": "Founded Rudralife"
+      },
+      {
+        "id": "years",
+        "value": "25+",
+        "label": "Years in Rudraksha research"
+      }
+    ],
+    "interval_seconds": 2,
+    "cta_label": "Consult the Rudralife experts",
+    "images": [
+      {
+        "id": "portrait",
+        "image": "/assets/rudralife/tanay-1.png",
+        "alt": "Dr. Tanay Seetha, founder of Rudralife"
+      },
+      {
+        "id": "bharat",
+        "image": "/assets/published/e0aedfc7-2050-4403-8dfd-3cce69268b04.png",
+        "alt": "Dr. Tanay Seetha on Republic Bharat Samwad"
+      },
+      {
+        "id": "podcast",
+        "image": "/assets/published/aafdb35c-d5ca-4eab-9116-e755a0802407.png",
+        "alt": "Dr. Tanay Seetha in conversation on Rudraksha"
+      }
+    ]
+  },
+  "featured": {
+    "visible": true,
+    "label": "As Featured In",
+    "speed_seconds": 40,
+    "items": [
+      {
+        "id": "1",
+        "image": "/assets/rudralife/media-1.jpg",
+        "alt": "The Times of India"
+      },
+      {
+        "id": "2",
+        "image": "/assets/rudralife/media-2.jpg",
+        "alt": "Lokmat"
+      },
+      {
+        "id": "3",
+        "image": "/assets/rudralife/media-3.jpg",
+        "alt": "Deccan Chronicle"
+      },
+      {
+        "id": "4",
+        "image": "/assets/rudralife/media-4.jpg",
+        "alt": "Hindustan Times"
+      },
+      {
+        "id": "5",
+        "image": "/assets/rudralife/media-5.jpg",
+        "alt": "Garavi Gujarat"
+      },
+      {
+        "id": "6",
+        "image": "/assets/rudralife/media-6.jpg",
+        "alt": "The Economic Times"
+      },
+      {
+        "id": "7",
+        "image": "/assets/rudralife/media-7.jpg",
+        "alt": "Sunrise Radio"
+      },
+      {
+        "id": "8",
+        "image": "/assets/rudralife/media-8.jpg",
+        "alt": "Navbharat Times"
+      },
+      {
+        "id": "9",
+        "image": "/assets/rudralife/media-9.jpg",
+        "alt": "The Hindu"
+      }
+    ]
+  }
+}

@@ -2,6 +2,7 @@ import "@/App.css";
 import './experience.css';
 import './peach.css';
 import './edition5.css';
+import './readability.css';
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ReactLenis } from "lenis/react";
 import { MotionConfig, useReducedMotion } from "framer-motion";
@@ -23,6 +24,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Landing />} />
             <Route path="/siddha-mala.html" element={<Landing />} />
+            <Route path="/siddha-mala-collection/" element={<Landing />} />
             <Route path="/siddha-mala/thankyou.html" element={<ThankYou />} />
             <Route path="/thank-you" element={<ThankYou />} />
             <Route path="/admin/login" element={<AdminLogin />} />

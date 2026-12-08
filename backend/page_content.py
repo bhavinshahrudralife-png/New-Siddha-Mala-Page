@@ -18,7 +18,7 @@ class PageResponse(BaseModel):
 
 async def seed_page(db, legacy):
     # The committed JSON is generated before serving, never reconstructed at runtime.
-    page = json.loads((Path(__file__).parent/'page_defaults.json').read_text())
+    page = json.loads((Path(__file__).parent/'page_defaults.json').read_text(encoding='utf-8'))
     if legacy.get('hero_title'): page['hero']['tagline'] = legacy['hero_title']
     if legacy.get('hero_subtitle'): page['hero']['description'] = legacy['hero_subtitle']
     for key in ('phone','email','whatsapp','address','hours','website'):
@@ -36,7 +36,7 @@ def validate_page(page):
                 'appearance', 'beadJourney', 'spiritual', 'founder', 'featured']
     if any(key not in page for key in required):
         raise HTTPException(422, 'The page is missing a required section.')
-    template = json.loads((Path(__file__).parent/'page_defaults.json').read_text())
+    template = json.loads((Path(__file__).parent/'page_defaults.json').read_text(encoding='utf-8'))
     def structure(value, example, path):
         if isinstance(example, dict):
             if not isinstance(value, dict): raise HTTPException(422, f'{path} must be an object.')

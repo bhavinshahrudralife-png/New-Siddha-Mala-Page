@@ -16,5 +16,7 @@ export function PageProvider({ children }) {
 }
 
 export function mediaUrl(url) {
-  return url?.startsWith('/api/') ? `${process.env.REACT_APP_BACKEND_URL}${url}` : url;
+  if (url?.startsWith('/api/')) return `${process.env.REACT_APP_BACKEND_URL}${url}`;
+  if (url?.startsWith('/assets/')) return `${process.env.PUBLIC_URL || ''}${url}`;
+  return url;
 }

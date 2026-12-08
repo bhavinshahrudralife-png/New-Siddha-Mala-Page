@@ -15,22 +15,23 @@ function sequenceReducer(state,action) {
 }
 
 // An explicit Play owns ONLY that button's focus. Any other focused control pauses.
-// Mouse hover always pauses; touch never creates sticky hover. No page auto-scrolling.
-export function useVisibleSequence(ref,count,seconds,enabled) {
+// Continuous customer stories keep playing after hover, focus and manual selection.
+// Other sequences pause on interaction; touch never creates sticky hover.
+export function useVisibleSequence(ref,count,seconds,enabled,{continuous=false}={}) {
   const visible=useInView(ref,{amount:.4});const reduced=useReducedMotion();
   const [state,dispatch]=useReducer(sequenceReducer,initial);
   const [hidden,setHidden]=useState(document.hidden);
   useEffect(()=>{const fn=()=>setHidden(document.hidden);document.addEventListener('visibilitychange',fn);return()=>document.removeEventListener('visibilitychange',fn);},[]);
   const focusBlocked=state.focusTarget&&state.focusTarget!==state.playOwner;
-  const reason=!enabled?'disabled':reduced?'reduced-motion':state.paused?'manual':hidden?'hidden':!visible?'offscreen':state.hovered?'hover':focusBlocked?'focus':count<2?'single-item':'playing';
+  const reason=!enabled?'disabled':reduced?'reduced-motion':!continuous&&state.paused?'manual':hidden?'hidden':!visible?'offscreen':!continuous&&state.hovered?'hover':!continuous&&focusBlocked?'focus':count<2?'single-item':'playing';
   const playing=reason==='playing';
   useEffect(()=>{
     if(!playing)return;
     const timer=setInterval(()=>dispatch({type:'advance',count}),Math.max(3,seconds)*1000);
     return()=>clearInterval(timer);
   },[playing,count,seconds,state.index]);
-  const select=useCallback(i=>dispatch({type:'select',index:(i+count)%count}),[count]);
-  const events={
+  const select=useCallback(i=>dispatch({type:continuous?'follow':'select',index:(i+count)%count}),[count,continuous]);
+  const events=continuous?{}:{
     onPointerEnter:e=>{if(e.pointerType==='mouse')dispatch({type:'hover',value:true});},
     onPointerLeave:()=>dispatch({type:'hover',value:false}),
     onFocusCapture:e=>dispatch({type:'focus',target:e.target}),

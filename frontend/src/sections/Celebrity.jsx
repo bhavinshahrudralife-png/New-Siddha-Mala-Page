@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { AnimatePresence,motion } from 'framer-motion';
-import { ArrowLeft,ArrowRight,Pause,Play } from 'lucide-react';
+import { ArrowLeft,ArrowRight } from 'lucide-react';
 import { usePage } from '../context/PageContext';
 import { ProductImage,SectionHeading } from '../components/Editorial';
 import { useVisibleSequence } from '../hooks/useVisibleSequence';
@@ -9,7 +9,7 @@ const initials=name=>name.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCas
 
 export default function Celebrity() {
   const page=usePage();const s=page.patrons;const ref=useRef(null);
-  const seq=useVisibleSequence(ref,s.items.length,s.interval_seconds,s.autoplay&&page.motion.enabled);
+  const seq=useVisibleSequence(ref,s.items.length,s.interval_seconds,s.autoplay&&page.motion.enabled,{continuous:true});
   const person=s.items[seq.index];
   if(!person)return null;
   return <section ref={ref} className="clients-section section-space" id="patrons" data-testid="celebrity-section">
@@ -33,7 +33,6 @@ export default function Celebrity() {
           <div className="sequence-controls">
             <button className="icon-button" onClick={()=>seq.select(seq.index-1)} aria-label="Previous story" data-testid="patron-previous"><ArrowLeft size={16}/></button>
             <button className="icon-button" onClick={()=>seq.select(seq.index+1)} aria-label="Next story" data-testid="patron-next"><ArrowRight size={16}/></button>
-            {!seq.reduced&&<button className="icon-button" onClick={seq.toggle} aria-pressed={!seq.paused} aria-label={seq.paused?'Play stories':'Pause stories'} data-testid="patron-autoplay">{seq.paused?<Play size={14}/>:<Pause size={14}/>}</button>}
           </div>
         </div>
         <div className="story-timer" aria-hidden="true"><motion.span key={`${seq.index}-${seq.playing}`} initial={{scaleX:0}} animate={{scaleX:seq.playing?1:0}} transition={{duration:seq.playing?s.interval_seconds:0,ease:'linear'}}/></div>
